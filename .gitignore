@@ -1,0 +1,12 @@
+# build outputs / release artifacts
+/dist/
+*.tar.zst
+SHA256SUMS.txt
+
+# editor / OS
+.vscode/
+.DS_Store
+
+# temp
+*.tmp
+*.swp
